@@ -1,0 +1,10 @@
+metric,value
+Accuracy,0.9587775408670931
+Precision,0.9136125654450262
+Recall,0.9331550802139037
+F1 Score,0.9232804232804233
+ROC-AUC,0.9896387138856246
+True Negatives,1000.0
+False Positives,33.0
+False Negatives,25.0
+True Positives,349.0
